@@ -119,7 +119,7 @@ const getMenuTemplate = () => {
     submenu: [
       {
         label: 'Learn More',
-        click () { require('electron').shell.openExternal('https://github.com/LesserChance/samplepad-editor') }
+        click () { require('electron').shell.openExternal('https://github.com/eugabrielsilva/samplepad-editor') }
       }
     ]
   })

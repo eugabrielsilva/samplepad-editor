@@ -3,7 +3,7 @@
   "productName": "SamplePad Kit Editor",
   "description": "Build drum kits for the Alesis SamplePad",
   "author": "Ryan Bateman",
-  "version": "0.8.0",
+  "version": "0.9.0",
   "private": true,
   "main": "electron/main.js",
   "scripts": {
